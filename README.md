@@ -1,7 +1,6 @@
-# Pill Player
+# Mini Player
 
-A very small audio player for the Mac that plays MP3, WAV and MIDI. The app is
-called Mini Player.
+A very small audio player for the Mac that plays MP3, WAV and MIDI.
 
 ## Features
 
@@ -15,6 +14,14 @@ called Mini Player.
 ## Build
 
 You need macOS 14 or later and Swift (the Xcode Command Line Tools are enough).
+
+To install it in the Applications folder:
+
+```sh
+sh install.sh
+```
+
+To build it and run it without installing:
 
 ```sh
 sh build.sh
